@@ -13,10 +13,12 @@ export default function HeroSection(): React.JSX.Element {
           brand="Din bil förtjänar professionell omsorg."
           description="Komplett bilservice, reparationer och bilvård för alla bilmärken och modeller. Lita på Glädjens – uppskattade av våra kunder med över 5 stjärnor i betyg."
           primaryButton={{
-            text: "Boka service idag",        href: "#contact"}}
+            text: "Boka service idag",
+            href: "tel:073-958 80 04"
+          }}
           secondaryButton={{
             text: "Läs mer om oss",        href: "#about"}}
-          imageSrc="https://images.pexels.com/photos/3264504/pexels-photo-3264504.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3264504"
+          imageSrc="https://picsum.photos/seed/1322827605/1200/800"
           textAnimation="fade-blur"
         />
         </SectionErrorBoundary>
