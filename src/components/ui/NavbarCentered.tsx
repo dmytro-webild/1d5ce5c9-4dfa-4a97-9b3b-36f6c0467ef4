@@ -59,7 +59,7 @@ const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
         <div className="relative mx-auto flex items-center justify-between h-full w-content-width">
           <a href="/" className="flex items-center">
             {logo.startsWith("http") || logo.startsWith("/") || logo.includes(".") ? (
-              <img src={logo} alt="Glädjens Biltvätt" className="h-16 md:h-22 w-auto object-contain" />
+              <img src={logo} alt="Glädjens Biltvätt" className="h-28 md:h-40 w-auto object-contain" />
             ) : (
               <span className="text-xl font-medium text-foreground">{logo}</span>
             )}
