@@ -8,25 +8,37 @@ import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 export default function ServicesSection(): React.JSX.Element {
   return (
     <div id="services" data-section="services">
-        <SectionErrorBoundary name="services">
-              <FeaturesTaggedCards
+      <SectionErrorBoundary name="services">
+        <FeaturesTaggedCards
           tag="Våra Tjänster"
           title="Expertis för din bil"
           description="Vi erbjuder ett komplett utbud av tjänster för att din bil ska prestera på topp."
           items={[
             {
-              tag: "Underhåll",          title: "Bilservice",          description: "Fullständig service enligt tillverkarens instruktioner för bibehållen nybilsgaranti.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846909202-c4vlme6v.jpg"},
+              tag: "Underhåll",
+              title: "Bilservice",
+              description: "Fullständig service enligt tillverkarens instruktioner för bibehållen nybilsgaranti.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846909202-c4vlme6v.jpg",
+              primaryButton: { text: "Läs mer", href: "#contact" },
+            },
             {
-              tag: "Reparation",          title: "Bilreparation",          description: "Fackmannamässig reparation av chassi, motor och bromssystem.",
-              imageSrc: "http://img.b2bpic.net/free-photo/male-car-mechanic-working-car-repair-shop_23-2150367551.jpg"},
+              tag: "Reparation",
+              title: "Bilreparation",
+              description: "Fackmannamässig reparation av chassi, motor och bromssystem.",
+              imageSrc: "http://img.b2bpic.net/free-photo/male-car-mechanic-working-car-repair-shop_23-2150367551.jpg",
+              primaryButton: { text: "Läs mer", href: "#contact" },
+            },
             {
-              tag: "Bilvård",          title: "Rekonditionering",          description: "Professionell bilvård som får din bil att skina och behåller dess andrahandsvärde.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785844798049-1rtvr1a8.jpg"},
+              tag: "Bilvård",
+              title: "Rekonditionering",
+              description: "Professionell bilvård som får din bil att skina och behåller dess andrahandsvärde.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785844798049-1rtvr1a8.jpg",
+              primaryButton: { text: "Läs mer", href: "#contact" },
+            },
           ]}
           textAnimation="slide-up"
         />
-        </SectionErrorBoundary>
-      </div>
+      </SectionErrorBoundary>
+    </div>
   );
 }
