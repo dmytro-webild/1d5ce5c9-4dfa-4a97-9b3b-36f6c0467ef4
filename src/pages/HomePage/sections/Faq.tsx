@@ -21,7 +21,7 @@ export default function FaqSection(): React.JSX.Element {
             {
               question: "Kan jag få prisförslag innan?",          answer: "Självklart, vi ger alltid ett prisförslag baserat på det arbete som ska utföras så att du vet vad det kommer att kosta."},
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/cheerful-girl-delivering-parcel-customer_23-2147767720.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846293065-yhrtt4p0.png"
           textAnimation="fade"
         />
         </SectionErrorBoundary>
