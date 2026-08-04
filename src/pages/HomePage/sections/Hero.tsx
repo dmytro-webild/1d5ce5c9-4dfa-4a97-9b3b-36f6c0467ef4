@@ -16,7 +16,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "Boka service idag",        href: "#contact"}}
           secondaryButton={{
             text: "Läs mer om oss",        href: "#about"}}
-          imageSrc="https://picsum.photos/seed/1439381342/1200/800"
+          imageSrc="https://picsum.photos/seed/865628570/1200/800"
           textAnimation="fade-blur"
         />
         </SectionErrorBoundary>
