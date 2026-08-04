@@ -42,7 +42,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarCentered
-      logo="Glädjens Biltvätt"
+      logo="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846293065-yhrtt4p0.png"
       ctaButton={{
         text: "Boka service",
         href: "#contact",
