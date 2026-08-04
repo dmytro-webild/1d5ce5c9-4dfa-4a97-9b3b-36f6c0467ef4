@@ -4,16 +4,16 @@
 @import "./styles/animations.css";
 
 :root {
-  /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: #f5faff;
+  /* @colorThemes/lightTheme/greenWhiteYellow */
+  --background: #f6fbf7;
   --card: #ffffff;
-  --foreground: #001122;
-  --primary-cta: #15479c;
-  --primary-cta-text: #f5faff;
-  --secondary-cta: #ffffff;
-  --secondary-cta-text: #001122;
-  --accent: #a8cce8;
-  --background-accent: #7ba3cf;
+  --foreground: #0d2818;
+  --primary-cta: #15803d;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #eab308;
+  --secondary-cta-text: #0d2818;
+  --accent: #ca8a04;
+  --background-accent: #166534;
 
   /* @layout/border-radius/rounded */
   --radius: 0.5rem;
