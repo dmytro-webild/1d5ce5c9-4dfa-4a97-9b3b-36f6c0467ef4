@@ -17,7 +17,7 @@ export default function ServicesSection(): React.JSX.Element {
             {
               tag: "Underhåll",          title: "Bilservice",          description: "Fullständig service enligt tillverkarens instruktioner för bibehållen nybilsgaranti.",          primaryButton: {
                 text: "Läs mer",            href: "#"},
-              imageSrc: "http://img.b2bpic.net/free-photo/blonde-sucessful-business-woman-speak-by-phone-near-her-car-wash-service-car_496169-320.jpg"},
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846909202-c4vlme6v.jpg"},
             {
               tag: "Reparation",          title: "Bilreparation",          description: "Fackmannamässig reparation av chassi, motor och bromssystem.",          primaryButton: {
                 text: "Läs mer",            href: "#"},
@@ -25,7 +25,7 @@ export default function ServicesSection(): React.JSX.Element {
             {
               tag: "Bilvård",          title: "Rekonditionering",          description: "Professionell bilvård som får din bil att skina och behåller dess andrahandsvärde.",          primaryButton: {
                 text: "Läs mer",            href: "#"},
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-woman-talking_23-2150171288.jpg"},
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785844798049-1rtvr1a8.jpg"},
           ]}
           textAnimation="slide-up"
         />

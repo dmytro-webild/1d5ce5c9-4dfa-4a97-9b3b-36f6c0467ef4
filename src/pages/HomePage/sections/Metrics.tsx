@@ -20,7 +20,7 @@ export default function MetricsSection(): React.JSX.Element {
             },
             {
               value: "5.0",          title: "Genomsnittsbetyg",          features: [
-                "Över 500 omdömen",            "Verifierad kvalitet"],
+                "Alltid nöjda kunder",            "Verifierad kvalitet"],
             },
             {
               value: "100%",          title: "Nöjda kunder",          features: [
