@@ -56,8 +56,8 @@ const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
           isScrolled ? "h-15 bg-background/80 backdrop-blur-sm" : "h-20 bg-background/0 backdrop-blur-0"
         )}
       >
-        <div className="relative mx-auto flex items-center justify-between h-full w-content-width">
-          <a href="/" className="flex items-center">
+        <div className="relative mx-auto flex items-center justify-between h-full w-content-width px-0">
+          <a href="/" className="flex items-center -ml-4 md:-ml-8 lg:-ml-12">
             {logo.startsWith("http") || logo.startsWith("/") || logo.includes(".") ? (
               <img src={logo} alt="Glädjens Biltvätt" className="h-28 md:h-40 w-auto object-contain" />
             ) : (
