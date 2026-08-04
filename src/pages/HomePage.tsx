@@ -94,7 +94,6 @@ export default function HomePage() {
       description="Vi är stolta över att ha över 5 stjärnor i betyg från våra nöjda kunder."
       testimonials={[
         {
-          id: "1",
           name: "Erik Svensson",
           role: "Bilägare",
           quote: "Fantastisk service och trevligt bemötande. Rekommenderas varmt!",
@@ -102,7 +101,7 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/blond-businessman-happy-expression_1194-3705.jpg",
         },
         {
-          id: "2",
+          id: "3",
           name: "Anna Lindholm",
           role: "Företagare",
           quote: "Proffsigt arbete på vår företagsbil. Snabba och pålitliga.",
@@ -118,7 +117,7 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/girl-totally-confident-assured-deal-already-her-hands-showing-okay-ok-gesture-smiling-lucky-self-assured-holding-hand-pocket-successful-businesswoman-happy-everything-alright_176420-35523.jpg",
         },
         {
-          id: "4",
+          id: "5",
           name: "Sara Berg",
           role: "Småbarnsförälder",
           quote: "Alltid smidig bokning och bra pris. Toppenställe!",
