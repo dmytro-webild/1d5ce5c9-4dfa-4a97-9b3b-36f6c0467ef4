@@ -13,7 +13,9 @@ export default function ContactSection(): React.JSX.Element {
           tag="Kontakt"
           text="Redo att boka service? Kontakta oss idag för ett prisförslag eller tidsbokning."
           primaryButton={{
-            text: "Boka nu",        href: "0739588004"}}
+            text: "Boka nu",
+            href: "tel:073-958 80 04"
+          }}
           secondaryButton={{
             text: "Kontakta oss",        href: "mailto:info@gladjen.se"}}
           textAnimation="slide-up"

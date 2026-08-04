@@ -45,7 +45,7 @@ export default function Layout() {
       logo="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846293065-yhrtt4p0.png"
       ctaButton={{
         text: "Boka service",
-        href: "#contact",
+        href: "tel:073-958 80 04",
       }}
      navItems={navItems} />
       </SectionErrorBoundary>
