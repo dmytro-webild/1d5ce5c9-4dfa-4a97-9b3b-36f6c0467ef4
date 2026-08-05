@@ -14,7 +14,7 @@ export default function HeroSection(): React.JSX.Element {
           description="Komplett bilservice, reparationer och bilvård för alla bilmärken och modeller. Lita på Glädjens – uppskattade av våra kunder med 5 stjärnor i betyg."
           primaryButton={{
             text: "Boka service idag",
-            href: "tel:073-958 80 04"
+            href: "tel:08365414"
           }}
           secondaryButton={{
             text: "Läs mer om oss",        href: "#about"}}
