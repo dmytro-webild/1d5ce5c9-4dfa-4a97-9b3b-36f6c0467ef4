@@ -63,7 +63,7 @@ const AboutInline = () => {
           </div>
           <div className="relative aspect-[16/10] overflow-hidden rounded-2xl shadow-md border border-foreground/10">
             <img
-              src="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785844798049-1rtvr1a8.jpg"
+              src="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785948232465-b2hevghn.jpg"
               alt="Glädjens Biltvätt och Bilverkstad bilvård"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
             />
