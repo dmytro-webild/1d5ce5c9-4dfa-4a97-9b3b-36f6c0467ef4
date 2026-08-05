@@ -11,7 +11,7 @@ export default function HeroSection(): React.JSX.Element {
         <SectionErrorBoundary name="hero">
               <HeroBrand
           brand="Din bil förtjänar professionell omsorg."
-          description="Komplett bilservice, reparationer och bilvård för alla bilmärken och modeller. Lita på Glädjens – uppskattade av våra kunder med över 5 stjärnor i betyg."
+          description="Komplett bilservice, reparationer och bilvård för alla bilmärken och modeller. Lita på Glädjens – uppskattade av våra kunder med 5 stjärnor i betyg."
           primaryButton={{
             text: "Boka service idag",
             href: "tel:073-958 80 04"
