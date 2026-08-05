@@ -18,7 +18,7 @@ export default function HeroSection(): React.JSX.Element {
           }}
           secondaryButton={{
             text: "Läs mer om oss",        href: "#about"}}
-          imageSrc="https://images.pexels.com/photos/3264504/pexels-photo-3264504.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3264504"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785926902117-xlqom9oo.jpg"
           textAnimation="fade-blur"
         />
         </SectionErrorBoundary>
