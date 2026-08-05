@@ -56,7 +56,7 @@ const AboutInline = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="relative aspect-[16/10] overflow-hidden rounded-2xl shadow-md border border-foreground/10">
             <img
-              src="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846909202-c4vlme6v.jpg"
+              src="https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785948163618-voduw6vp.jpg"
               alt="Glädjens Biltvätt och Bilverkstad"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
             />
