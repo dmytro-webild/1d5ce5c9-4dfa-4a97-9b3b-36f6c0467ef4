@@ -26,7 +26,7 @@ export default function ServicesSection(): React.JSX.Element {
               title: "Bilreparation",
               description: "Fackmannamässig reparation av chassi, motor och bromssystem.",
               primaryButton: { text: "Läs mer", href: "#contact" },
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785947720805-3rkj8vs3.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785947952854-4u7csd6q.jpg",
             },
             {
               tag: "Bilvård",
