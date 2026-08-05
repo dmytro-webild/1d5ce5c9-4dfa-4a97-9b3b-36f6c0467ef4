@@ -19,7 +19,7 @@ export default function ServicesSection(): React.JSX.Element {
               title: "Bilservice",
               description: "Fullständig service enligt tillverkarens instruktioner för bibehållen nybilsgaranti.",
               primaryButton: { text: "Läs mer", href: "#contact" },
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846909202-c4vlme6v.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785947458457-e05gj52s.jpg",
             },
             {
               tag: "Reparation",
@@ -33,7 +33,7 @@ export default function ServicesSection(): React.JSX.Element {
               title: "Rekonditionering",
               description: "Professionell bilvård som får din bil att skina och behåller dess andrahandsvärde.",
               primaryButton: { text: "Läs mer", href: "#contact" },
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785844798049-1rtvr1a8.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785947467597-kvx8e1hp.jpg",
             },
           ]}
           textAnimation="slide-up"
