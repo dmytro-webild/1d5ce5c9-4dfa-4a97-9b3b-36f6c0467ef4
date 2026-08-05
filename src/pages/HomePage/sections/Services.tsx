@@ -18,18 +18,21 @@ export default function ServicesSection(): React.JSX.Element {
               tag: "Underhåll",
               title: "Bilservice",
               description: "Fullständig service enligt tillverkarens instruktioner för bibehållen nybilsgaranti.",
+              primaryButton: { text: "Läs mer", href: "#contact" },
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785846909202-c4vlme6v.jpg",
             },
             {
               tag: "Reparation",
               title: "Bilreparation",
               description: "Fackmannamässig reparation av chassi, motor och bromssystem.",
+              primaryButton: { text: "Läs mer", href: "#contact" },
               imageSrc: "http://img.b2bpic.net/free-photo/male-car-mechanic-working-car-repair-shop_23-2150367551.jpg",
             },
             {
               tag: "Bilvård",
               title: "Rekonditionering",
               description: "Professionell bilvård som får din bil att skina och behåller dess andrahandsvärde.",
+              primaryButton: { text: "Läs mer", href: "#contact" },
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HRTXEpAsmBVS8LBh6Yy3w7B8AU/uploaded-1785844798049-1rtvr1a8.jpg",
             },
           ]}
