@@ -33,10 +33,15 @@ const ContactInline = () => {
                 className="md:max-w-8/10 text-5xl 2xl:text-6xl leading-[1.15] font-semibold text-center text-balance"
               />
 
-              <div className="flex items-center gap-2 text-lg text-foreground mt-3 font-medium">
-                <MapPin className="w-5 h-5 shrink-0 text-accent" />
+              <a
+                href="https://maps.google.com/?q=Sandav%C3%A4gen+1,+194+63+Upplands+V%C3%A4sby"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 py-2 mt-3 rounded secondary-button text-secondary-cta-text font-medium text-sm"
+              >
+                <MapPin className="w-4 h-4 shrink-0" />
                 <span>Sandavägen 1, 194 63 Upplands Väsby</span>
-              </div>
+              </a>
 
               <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
                 <Button text={primaryButton.text} href={primaryButton.href} variant="primary" />
